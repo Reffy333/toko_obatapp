@@ -7,7 +7,7 @@
 ## 👨‍💻 Developer
 
 **Nama Developer:**  
-**Rahmad Adrian Ilahi**
+****Rahmad adrian Ilahi-Nandicho Naufal Riza-Reffy anggelina:** **
 
 **Peran:**  
 Fullstack Web Developer  
@@ -17,10 +17,11 @@ Fullstack Web Developer
 
 ## 🚀 Deployment
 
-**Rahmad adrian Ilahi-Nandicho Naufal Riza-Reffy anggelina:**  
+**Nama DepApp Name:**  
+**tokoobatapp**
 
 **URL Deployment:**  
-()  
+(https://rahmadadrianilahi.github.io/toko_obatapp/)  
 
 ---
 
